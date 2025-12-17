@@ -1,0 +1,6 @@
+body h1 {
+  color: rgb(226, 65, 52);
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}

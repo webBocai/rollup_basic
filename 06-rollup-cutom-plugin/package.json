@@ -1,0 +1,11 @@
+{
+  "name": "06-rollup-cutom-plugin",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/pluginutils": "^5.3.0",
+    "mini-svg-data-uri": "^1.4.4",
+    "rollup": "^4.53.3"
+  }
+}

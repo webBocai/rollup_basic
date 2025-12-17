@@ -1,0 +1,1 @@
+类型:error 内容:console.error('hello rollup.js', number);

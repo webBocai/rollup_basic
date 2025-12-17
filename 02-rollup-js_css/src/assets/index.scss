@@ -1,0 +1,9 @@
+$color: oklch(61% 0.2 29);
+
+body {
+
+    h1 {
+        color: $color;
+        user-select: none;
+    }
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="" />
+  </head>
+  <body>
+    2222229999
+    <h1>6666</h1>
+    <div id="app"></div>
+    <script>
+      let obj = {
+        name: 'zs',
+        age: 14,
+        *[Symbol.iterator]() {
+          yield Object.values(this);
+        },
+      };
+      // 如何让 obj 这个对象被 for of 遍历
+      for (const value of obj) {
+        console.log('value', value);
+      }
+    </script>
+  </body>
+</html>

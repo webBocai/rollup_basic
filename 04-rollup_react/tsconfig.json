@@ -1,0 +1,50 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    /* 模块解析 */
+    "moduleResolution": "node",           // Node.js 风格的模块解析
+    "esModuleInterop": true,              // 允许默认导入 CommonJS 模块
+    "allowSyntheticDefaultImports": true, // 允许合成默认导入
+    
+    /* 路径别名 */
+    "baseUrl": ".",                       // 路径解析的基准目录
+    "paths": {
+      "@/*": ["src/*"]                    // @ 别名指向 src 目录
+    },
+    
+    /* 编译目标 */
+    "module": "esnext",                   // 使用最新的 ES 模块语法
+    "target": "es5",                      // 编译目标为 ES5（Babel 会进一步处理）
+    
+    /* 构建配置 */
+    "noEmit": true,                       // 不输出文件（由 Rollup 负责打包）
+    // 注意：不要使用 allowImportingTsExtensions，它会与 Rollup 打包冲突
+    
+    /* 源码映射 */
+    "sourceMap": true,                    // 生成 source map
+    "declaration": false,                 // 不生成声明文件
+    "declarationMap": false,              // 不生成声明文件的 source map
+    
+    /* JSX 配置 */
+    "jsx": "react-jsx",                   // 使用新的 JSX 转换（React 17+）
+    
+    /* 严格模式 */
+    "strict": true,                       // 启用所有严格类型检查选项
+    "noUncheckedIndexedAccess": true,     // 索引访问时添加 undefined 检查
+    "exactOptionalPropertyTypes": true,   // 可选属性严格检查
+    
+    /* 代码质量 */
+    "isolatedModules": true,              // 确保每个文件都可以独立转译
+    "verbatimModuleSyntax": true,         // 保留模块语法
+    "noUncheckedSideEffectImports": true, // 检查副作用导入
+    "moduleDetection": "force",           // 强制模块检测
+    "skipLibCheck": true                  // 跳过库文件的类型检查（提升性能）
+  },
+  
+  /* 包含的文件 */
+  "include": [
+    "src/**/*",           // 源码目录
+    "rollup.config.ts",   // Rollup 配置文件
+    "global.d.ts"         // 全局类型声明
+  ]
+}
